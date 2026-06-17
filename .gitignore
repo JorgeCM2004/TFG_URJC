@@ -1,0 +1,43 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+.python-version
+
+# Virtual environments
+.venv
+
+# Data
+data/
+vectorstore/
+
+# Results
+images/
+
+# Environment
+.env
+.env.*
+.env.local
+
+# Node.js / React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.eslintcache
+
+# Benchmark and Evaluation
+*.csv
+llm_judge.py
+generate_metrics.py
+generate_diagrams.py
+generate_token_metrics.py
+run_axel_benchmark.py
+run_benchmark.py
+scratch_*.py
+cli.py
+src/llm_judge/
+src/testing/

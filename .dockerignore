@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+frontend/node_modules/
+frontend/dist/
+.streamlit/
+.python-version
+.env
+*.csv
+images/
+scratch_test.py
+*.md
